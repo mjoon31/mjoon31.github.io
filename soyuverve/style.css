@@ -76,6 +76,7 @@ summary:focus-visible {
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: .18em;
+  text-decoration-skip-ink: none;
   cursor: pointer;
   user-select: text;
 }
